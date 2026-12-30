@@ -1,0 +1,4 @@
+{"name":"scverse","private":true,"type":"module","packageManager":"pnpm@9.15.9",
+"scripts":{"dev":"pnpm -r --parallel dev","build":"pnpm --filter web build","typecheck":"tsc --noEmit","test":"vitest run"},
+"devDependencies":{"@types/earcut":"3.0.0","vite":"6.3.6","typescript":"5.9.3","vitest":"3.2.4","tsx":"4.20.6","@types/node":"22.18.0","@types/react":"18.3.24","@types/react-dom":"18.3.7"},
+"dependencies":{"@scverse/shared":"workspace:*","colyseus":"0.16.5","colyseus.js":"0.16.22"}}
